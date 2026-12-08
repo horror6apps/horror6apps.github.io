@@ -1,8 +1,5 @@
-# robots.txt - Horror Apps Studio
-# Optimized for GitHub Pages
-
 User-agent: *
 Allow: /
+Disallow: /404.html
 
-# Sitemap location
 Sitemap: https://horror6apps.github.io/sitemap.xml
